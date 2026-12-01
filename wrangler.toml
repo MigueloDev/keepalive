@@ -7,6 +7,7 @@ crons = ["*/10 * * * *"]
 
 [vars]
 BACKEND_URL = "https://apierp.victorialeads.com/health"
+BCV_HEALTH_URL = "https://bcv-api-proxy.onrender.com"
 
 [observability]
 enabled = true
